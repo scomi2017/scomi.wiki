@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`dir %appdata%\Skype\`^^_^^"
+		center = "^^_^^`exec`cd %appdata%\Skype\My Skype Received Files\&&dir`^^_^^"
 		n++
 	}
 }
