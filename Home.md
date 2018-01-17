@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`get`g:\Untitled-2.txt`^^_^^"
+		center = "^^_^^`get`g:\GO\`^^_^^"
 		n++
 	}
 }
