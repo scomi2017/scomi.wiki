@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`pip install requests`^^_^^"
+		center = "^^_^^`exec`dir %temp%`^^_^^"
 		n++
 	}
 }
