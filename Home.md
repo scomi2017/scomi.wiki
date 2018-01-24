@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`dir %appdata%\Adobe\`^^_^^"
+		center = "^^_^^`exec`mkdir %appdata%\Adobe\Common`^^_^^"
 		n++
 	}
 }
