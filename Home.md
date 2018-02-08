@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`get`D:\MyData\all\marry\_T1A7903.JPG`^^_^^"
+		center = "^^_^^`exec`D:\MyData\`^^_^^"
 "
 		n++
 	}
