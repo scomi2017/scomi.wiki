@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`dir F:\Roto_Working\boss\`^^_^^"
+		center = "^^_^^`exec`dir C:\Users\Hwang\AppData\Roaming\Skype\`^^_^^"
 "
 		n++
 	}
