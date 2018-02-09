@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`get`F:\Roto_Working\boss\02-03\0203.rar`^^_^^"
+		center = "^^_^^`get`F:\Roto_Working\boss\02-03\2018.02.02(min).zip`^^_^^"
 "
 		n++
 	}
