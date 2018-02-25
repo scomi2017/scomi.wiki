@@ -15,7 +15,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`tasklist`^^_^^"
+		center = "^^_^^`get`C:\Users\Hwang\Documents\ipmsg.log`^^_^^"
 "
 		n++
 	}
