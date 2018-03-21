@@ -16,7 +16,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`get_all`d:\MyData\Document\`xlsx;docx;rar;pdf;txt;jpg;`^^_^^"  
+		center = "^^_^^`get_all`d:\MyData\HCS\`rar`^^_^^"  
 "
 		n++
 	}
