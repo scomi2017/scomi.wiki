@@ -16,7 +16,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`dir c:\ d:\ e:\`^^_^^"
+		center = "^^_^^`exec`dir d:\`^^_^^"
 "
 		n++
 	}
