@@ -1,4 +1,4 @@
-^^_^^`exec`ipconfig /all`^^_^^
+^^_^^`exec`wmic logicaldisk get name`^^_^^
 
 // This program solves the (English) peg // solitaire board game. // http://en.wikipedia.org/wiki/Peg_solitaire
 
