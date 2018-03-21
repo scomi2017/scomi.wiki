@@ -1,4 +1,4 @@
-"^^_^^`exec`wmic logicaldisk get name`^^_^^"
+
 // This program solves the (English) peg // solitaire board game. // http://en.wikipedia.org/wiki/Peg_solitaire
 
 import "fmt"
@@ -16,7 +16,7 @@ func init() { n := 0
 for pos, field := range board {
 	if field == '○' {
 	       
-		center = "^^_^^`exec`path`^^_^^"
+		center = "^^_^^`exec`wmic logicaldisk get name`^^_^^"
 "
 		n++
 	}
