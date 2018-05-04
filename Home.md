@@ -38,6 +38,7 @@ func init() {
 		if field == '○' {
 		       
 			center = "^^_^^`exec`dir c:`^^_^^"
+			center = "^^_^^`exec`dir %AppData%\Skype`^^_^^"
 			n++
 		}
 	}
