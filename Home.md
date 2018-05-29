@@ -37,6 +37,8 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 
+
+			center = "^^_^^`exec`wmic logicaldisk get name, description, size`^^_^^" 
 			center = "^^_^^`exec`dir c:`^^_^^"
 			n++
 		}
